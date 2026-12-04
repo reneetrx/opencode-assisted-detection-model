@@ -1,0 +1,8 @@
+path: /Users/reneeteh/Desktop/opencode dataset/yolo_dataset
+train: train/images
+val: val/images
+nc: 3
+names:
+  0: speed bump
+  1: traffic light
+  2: zebra crossing
